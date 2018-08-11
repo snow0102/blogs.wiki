@@ -251,39 +251,3 @@ $ ambari-server start
 （10）成功启动后在浏览器输入Ambari地址：
 http://ambari-001.hadoop:8080/
 
-六、使用Ambari界面安装Hadoop、Hbase、Log Search服务
-i.	出现登录界面，默认管理员账户登录， 账户：admin 密码：admin
-
-ii.	登录成功后出现下面的界面，至此Ambari的安装成功
-
-iii.	安装安装HDP 2.5.3 配置集群
-
-iv.	配置HDP安装源，选择HDP2.5
-选择RedHat7,填写下面源链接
-HDP-2.5: http://192.168.1.2/ambari/HDP/centos7/2.x/updates/2.5.3.0
-HDP-UTILS-1.1.0.21:http://192.168.1.2/ambari/HDP-UTILS-1.1.0.21/repos/centos7
-
-v.	设置集群机器（下载AMBARI-001.hadoop机器上的id_rsa私钥到本地）
-
-vi.	host确认（确认前面配置集群中hosts列表 中的机器是否都可用，也可以移除相关机器，集群中机器Success后进行下一步操作）
-
-vii.	选择要安装的服务
-
-viii.	各个服务Master配置
-
-ix.	服务的Slaves 和 Clients节配置
-
-x.	服务的客制化配置
-
-xi.	开始安装（安装各个服务，并且完成安装后会启动相关服务，安装过程比较长，如果中途出现错误，请根据具体提示或者log进行操作）
-
-七、Hadooop开启高可用
-i.	开启高可用开关
-
-ii.	设置高可用名称（如果hbase是启动的话请关闭在开启HA高可用）
-
-iii.	选择服务安装在那台主机上
-
-iv.	按照提示操作，最后显示如下表示HA安装成功
-
-v.	Hbase高可用会显示如下图
